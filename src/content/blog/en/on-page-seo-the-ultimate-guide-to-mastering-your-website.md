@@ -83,6 +83,165 @@ heroImage: "/assets/blog/covers/on-page-seo-the-ultimate-guide-to-mastering-your
 <p>Optimizing for these metrics is crucial for <strong>On-Page SEO</strong> and user experience.</p>
 <h3>Navigability and web architecture</h3>
 <p>A logical and easy-to-navigate website structure helps both users and search engines. Organize your content into clear categories, use intuitive menus, and a sitemap (XML) to facilitate crawling and indexing.</p>
+<h2 id="servicios-seo-on-page">SEO On Page Service Levels: Basic, Advanced, and Premium</h2>
+<p>We offer three levels of <strong>SEO On Page</strong> service tailored to the needs and goals of each business:</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Basic</th>
+<th>Advanced</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SEO Audit</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Content Optimization</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Keyword Research</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Meta Tags Optimization</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Image Optimization</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Site Speed Improvement</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>URL Structure</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Internal Links</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Header Optimization</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Rich Snippets and Structured Data</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>User Experience Optimization</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Responsive Web Design</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Analysis and Reporting</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Website Security</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>SEO Content Creation</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Conversion Rate Improvement</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Menu, Footer and Sidebar Optimization</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Continuous Monitoring and Maintenance</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+<h3>Detail of each included service</h3>
+<h4>SEO Audit</h4>
+<p>We perform a comprehensive audit to identify areas for improvement on your website. With our SEO On Page, we detect opportunities to optimize every corner of your page and increase your visibility.</p>
+<h4>Content Optimization</h4>
+<p>We improve and create relevant, engaging content optimized for the keywords that matter most to your business. Our SEO On Page ensures every word counts and attracts your target audience.</p>
+<h4>Keyword Research</h4>
+<p>We discover the most effective keywords for your site. Our SEO On Page is based on detailed research so you attract the right and relevant traffic.</p>
+<h4>Meta Tags Optimization</h4>
+<p>We adjust titles, descriptions, and meta tags to be irresistible to both search engines and users. With our SEO On Page, every page will shine in search results.</p>
+<h4>Image Optimization</h4>
+<p>We compress and tag your images to improve loading speed and accessibility. Our SEO On Page includes all the techniques needed for your images to work for you too.</p>
+<h4>Site Speed Improvement</h4>
+<p>We accelerate your website to deliver a fast, seamless experience. A fast site not only pleases users but is also rewarded by search engines thanks to our SEO On Page.</p>
+<h4>URL Structure</h4>
+<p>We create clear, user-friendly URLs that improve navigation and indexing. Our SEO On Page ensures every link on your site is optimized for peak performance.</p>
+<h4>Internal Links</h4>
+<p>We optimize your internal linking to improve navigation and distribute page authority. With our SEO On Page, your users and search engines will always find what they're looking for.</p>
+<h4>Header Optimization</h4>
+<p>We organize your headers for a logical and attractive structure. Our SEO On Page ensures your content is easy to read and well-organized.</p>
+<h4>Rich Snippets and Structured Data</h4>
+<p>We implement rich snippets and structured data so your site stands out in search results. Our SEO On Page helps you capture user attention at first glance.</p>
+<h4>User Experience Optimization</h4>
+<p>We improve user experience to increase dwell time and reduce bounce rate. Our SEO On Page creates intuitive and engaging navigation.</p>
+<h4>Responsive Web Design</h4>
+<p>We ensure your site is perfectly optimized for mobile devices. With our SEO On Page, your page will look great and work flawlessly on any screen.</p>
+<h4>Analysis and Reporting</h4>
+<p>We provide detailed reports on your SEO On Page performance. We keep you informed and adjust the strategy based on the results obtained.</p>
+<h4>Website Security</h4>
+<p>We implement security measures to protect your site and users. A secure site is fundamental for SEO On Page and visitor trust.</p>
+<h4>SEO Content Creation</h4>
+<p>We develop new, engaging content optimized for the most important keywords. Our SEO On Page ensures every piece of content adds value and attracts traffic.</p>
+<h4>Conversion Rate Improvement</h4>
+<p>We optimize key elements to convert visitors into customers. Our SEO On Page not only attracts traffic but also improves your conversions.</p>
+<h4>Menu, Footer and Sidebar Optimization</h4>
+<p>We review and optimize menu, footer, and sidebar content to improve navigation and SEO. Our SEO On Page considers every detail for better usability.</p>
+<h4>Continuous Monitoring and Maintenance</h4>
+<p>We perform constant monitoring and maintain SEO On Page optimizations so your site stays up-to-date and competitive in search engines.</p>
 <h2 id="monitoreo-analisis">Monitoring and analysis: Measuring on-page success</h2>
 <h3>Essential tools</h3>
 <p>To measure the effectiveness of your <strong>On-Page SEO</strong> efforts, you'll need tools like:</p>

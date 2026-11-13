@@ -161,6 +161,158 @@ heroImage: "/assets/blog/covers/web-maintenance-the-ultimate-guide-to-a-secure-a
 </li>
 </ul>
 <p>Many companies offer <strong>web maintenance</strong> plans tailored to different needs, which can be a balanced solution.</p>
+<h2 id="servicios-mantenimiento-web">Web Maintenance Service Levels: Basic, Advanced, and Premium</h2>
+<p>We offer three levels of <strong>web maintenance</strong> service tailored to the needs and goals of each business:</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Basic</th>
+<th>Advanced</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Webmaster</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>FTP Access</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Emails</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Content Management</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Search Engine Optimization (SEO)</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Speed Optimization</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Web Performance Reports</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Plugin and Theme Updates</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Spam Control</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Backups</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Error Correction</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Security Firewall and Antivirus</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Web Hosting</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>GDPR and Cookie Data Protection</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Web Monitoring</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Domain Management</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Advisory and Training</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+
+<h3>Detail of each included service</h3>
+<h4>Webmaster</h4>
+<p>We offer phone, email, and online chat support. Our web maintenance includes manuals and guides, and we guarantee responses within 24 hours.</p>
+<h4>FTP Access</h4>
+<p>We provide FTP accounts so you have full control of your content. With our web maintenance, you'll always have absolute access to your site.</p>
+<h4>Emails</h4>
+<p>We create Webmail and POP3 accounts, and provide a configuration panel. Our web maintenance ensures your emails always reach their destination and we explain any issues.</p>
+<h4>Content Management</h4>
+<p>We update texts, images, videos, and more according to your needs. With our web maintenance, your content will always be fresh and relevant.</p>
+<h4>Search Engine Optimization (SEO)</h4>
+<p>We improve your site's visibility in search engines. Our web maintenance includes SEO strategies to attract more visits and improve your positioning.</p>
+<h4>Speed Optimization</h4>
+<p>We increase your site's loading speed to improve user experience. Our web maintenance includes optimization techniques to make your page faster and more efficient.</p>
+<h4>Web Performance Reports</h4>
+<p>We provide detailed reports on your site's performance, including SEO and rankings. Our web maintenance keeps you informed and helps you continuously improve.</p>
+<h4>Plugin and Theme Updates</h4>
+<p>We take care of keeping your site up to date with the latest updates. With our web maintenance service, your page will always be updated and running smoothly.</p>
+<h4>Spam Control</h4>
+<p>We prevent spam from affecting your website. Our web maintenance service includes tools and techniques to keep your page free of unwanted content.</p>
+<h4>Backups</h4>
+<p>We perform regular backups of your site, emails, and databases. Our web maintenance ensures your information is protected and always available.</p>
+<h4>Error Correction</h4>
+<p>We solve any technical issues that may arise on your site. With our web maintenance, we guarantee an error-free page for optimal user experience.</p>
+<h4>Security Firewall and Antivirus</h4>
+<p>We protect your site with the best antivirus solutions. Our web maintenance includes antivirus installation and updates to ensure your page is always secure.</p>
+<h4>Web Hosting</h4>
+<p>We offer reliable and secure hosting. Our web maintenance includes hosting management so it's always available and fast.</p>
+<h4>GDPR and Cookie Data Protection</h4>
+<p>We comply with data protection regulations and cookie management. Our web maintenance guarantees your site complies with all privacy laws.</p>
+<h4>Web Monitoring</h4>
+<p>We constantly monitor your site to detect and resolve issues before they affect your users. With our web maintenance, your page will always be in optimal condition.</p>
+<h4>Domain Management</h4>
+<p>We handle domain renewal and management. Our web maintenance includes all aspects related to your domain name administration.</p>
+<h4>Advisory and Training</h4>
+<p>We provide advisory sessions and training so you can manage your site more effectively. Our web maintenance includes training for you and your team.</p>
 <h2 id="beneficios-mantenimiento">Tangible benefits of ongoing web maintenance</h2>
 <p>Investing in <strong>web maintenance</strong> translates into multiple benefits for your digital business:</p>
 <ul>

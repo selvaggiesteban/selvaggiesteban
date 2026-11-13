@@ -103,6 +103,109 @@ heroImage: "/assets/blog/covers/seo-off-page-la-guia-definitiva-para-dominar-el-
 <h2 id="offpage-vs-onpage">SEO off-page vs. SEO on-page: ¿Cuál es más importante?</h2>
 <p>No se trata de cuál es más importante, sino de cómo trabajan juntos. El SEO On-Page sienta las bases: un sitio web bien estructurado, rápido y con contenido relevante es la condición previa. Sin una buena base On-Page, los esfuerzos Off-Page serán menos efectivos, ya que los motores de búsqueda no verán un sitio de calidad al que valga la pena dirigir a los usuarios.</p>
 <p>Por otro lado, por muy optimizado que esté tu sitio internamente, sin la autoridad y la confianza que se construyen a través del <strong>SEO Off-Page</strong>, es difícil superar a la competencia en nichos competitivos. Ambos son componentes indispensables de una estrategia SEO integral y deben abordarse de manera coordinada para obtener los mejores resultados.</p>
+<h2 id="servicios-seo-off-page">Niveles de Servicio SEO Off Page: Básico, Avanzado y Premium</h2>
+<p>Ofrecemos tres niveles de servicio de <strong>SEO Off Page</strong> adaptados a las necesidades y objetivos de cada negocio:</p>
+<table>
+<thead>
+<tr>
+<th>Servicio</th>
+<th>Básico</th>
+<th>Avanzado</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Construcción de enlaces (Link Building)</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Creación de contenido para blogs externos</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Guest blogging</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Marketing en redes sociales</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Participación en foros y comunidades</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Optimización de perfiles de negocios</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Reseñas y testimonios</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Promoción de contenido</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Monitoreo de menciones de marca</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Construcción de relación con Webmasters</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Análisis y reportes</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+<h3>Detalle de cada servicio incluido</h3>
+<h4>Construcción de enlaces (Link Building)</h4>
+<p>Creamos una red de enlaces de calidad hacia tu sitio desde páginas relevantes y autorizadas. Nuestro SEO Off Page mejora la autoridad de tu dominio y tu ranking en los motores de búsqueda.</p>
+<h4>Creación de contenido para blogs externos</h4>
+<p>Escribimos y publicamos artículos en blogs relevantes y de alta autoridad. Con nuestro SEO Off Page, ganarás visibilidad y atraerás tráfico desde fuentes externas.</p>
+<h4>Guest blogging</h4>
+<p>Colaboramos con bloggers influyentes para que escriban sobre tu marca. Este servicio de SEO Off Page incrementa tu credibilidad y te conecta con nuevas audiencias.</p>
+<h4>Marketing en redes sociales</h4>
+<p>Gestionamos tus perfiles sociales para aumentar la interacción y compartir contenido valioso. Nuestro SEO Off Page potencia tu presencia en redes, atrayendo más visitas a tu sitio.</p>
+<h4>Participación en foros y comunidades</h4>
+<p>Nos involucramos en foros y comunidades online relevantes a tu nicho, compartiendo contenido útil y enlaces a tu sitio. El SEO Off Page fomenta la interacción y genera tráfico de calidad.</p>
+<h4>Optimización de perfiles de negocios</h4>
+<p>Optimizamos tus perfiles en directorios y plataformas de negocios como Google My Business y Yelp. Nuestro SEO Off Page asegura que tu negocio se destaque y sea fácil de encontrar.</p>
+<h4>Reseñas y testimonios</h4>
+<p>Fomentamos y gestionamos reseñas positivas en sitios de opinión y directorios. El SEO Off Page se beneficia de una buena reputación online, mejorando la confianza de los clientes.</p>
+<h4>Promoción de contenido</h4>
+<p>Compartimos y promocionamos tu contenido en múltiples plataformas para maximizar su alcance. Nuestro SEO Off Page se asegura de que tu contenido llegue a la audiencia correcta.</p>
+<h4>Monitoreo de menciones de marca</h4>
+<p>Rastreamos y respondemos a las menciones de tu marca en la web para mantener una imagen positiva. El SEO Off Page se beneficia del monitoreo activo y la gestión de la reputación.</p>
+<h4>Construcción de relación con Webmasters</h4>
+<p>Establecemos relaciones con webmasters y propietarios de sitios para oportunidades de colaboración. El SEO Off Page se fortalece con una red sólida de contactos en línea.</p>
+<h4>Análisis y reportes</h4>
+<p>Proporcionamos informes detallados sobre los resultados de nuestras estrategias de SEO Off Page. Te mantenemos informado y ajustamos nuestras tácticas según sea necesario.</p>
 <h2 id="conclusion">Conclusión</h2>
 <p>El <strong>SEO Off-Page</strong> es un componente irremplazable de cualquier estrategia de posicionamiento web exitosa. Desde el fundamental link building hasta la gestión de la reputación online y la participación en redes sociales, cada una de estas tácticas contribuye a construir la autoridad y la confianza que tu sitio web necesita para escalar en los rankings de los motores de búsqueda.</p>
 <p>Recuerda que la paciencia y la consistencia son clave. La construcción de un perfil de enlaces sólido y una reputación online lleva tiempo y esfuerzo, pero los beneficios a largo plazo en términos de visibilidad, tráfico y autoridad de marca son inmensos. Invierte en una estrategia Off-Page bien pensada y verás cómo tu presencia digital se fortalece significativamente. ¡Es hora de llevar tu SEO al siguiente nivel!</p>

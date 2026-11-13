@@ -161,6 +161,158 @@ heroImage: "/assets/blog/covers/mantenimiento-web-la-guia-definitiva-para-un-sit
 </li>
 </ul>
 <p>Muchas empresas ofrecen planes de <strong>mantenimiento web</strong> adaptados a diferentes necesidades, lo que puede ser una solución equilibrada.</p>
+<h2 id="servicios-mantenimiento-web">Niveles de Servicio de Mantenimiento Web: Básico, Avanzado y Premium</h2>
+<p>Ofrecemos tres niveles de servicio de <strong>mantenimiento web</strong> adaptados a las necesidades y objetivos de cada negocio:</p>
+<table>
+<thead>
+<tr>
+<th>Servicio</th>
+<th>Básico</th>
+<th>Avanzado</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Webmaster</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Accesos FTP</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Emails</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Gestión de contenido</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Optimización para motores de búsqueda (SEO)</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Optimización de velocidad</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Informes de rendimiento web</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Actualizaciones plugins y temas</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Control de spam</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Copias de seguridad</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Corrección de errores</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Firewall de seguridad y antivirus</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Hosting web</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Protección de datos RGPD y cookies</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Monitoreo web</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Gestión de dominios</td>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>Asesoramiento y capacitación</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+
+<h3>Detalle de cada servicio incluido</h3>
+<h4>Webmaster</h4>
+<p>Ofrecemos asistencia telefónica, por e-mail y chat en línea. Nuestro mantenimiento web incluye manuales e instructivos y garantizamos respuestas en menos de 24 horas.</p>
+<h4>Accesos FTP</h4>
+<p>Proveemos cuentas FTP para que tengas control total de tu contenido. Con nuestro mantenimiento web, siempre tendrás acceso absoluto a tu sitio.</p>
+<h4>Emails</h4>
+<p>Creamos cuentas de Webmail y POP3, y ofrecemos un panel de configuración. Nuestro mantenimiento web asegura que tus correos siempre lleguen a su destino y te explicamos cualquier inconveniente.</p>
+<h4>Gestión de contenido</h4>
+<p>Actualizamos textos, imágenes, videos y más según tus necesidades. Con nuestro mantenimiento web, tu contenido estará siempre fresco y relevante.</p>
+<h4>Optimización para motores de búsqueda (SEO)</h4>
+<p>Mejoramos la visibilidad de tu sitio en los motores de búsqueda. Nuestro mantenimiento web incluye estrategias SEO para atraer más visitas y mejorar tu posicionamiento.</p>
+<h4>Optimización de velocidad</h4>
+<p>Aumentamos la velocidad de carga de tu sitio para mejorar la experiencia del usuario. Nuestro mantenimiento web incluye técnicas de optimización para hacer tu página más rápida y eficiente.</p>
+<h4>Informes de rendimiento web</h4>
+<p>Te proporcionamos informes detallados sobre el rendimiento de tu sitio, incluyendo SEO y ranking. Nuestro mantenimiento web te mantiene informado y te ayuda a mejorar continuamente.</p>
+<h4>Actualización de plugins y temas</h4>
+<p>Nos encargamos de mantener tu sitio al día con las últimas actualizaciones. Con nuestro servicio de mantenimiento web, tu página siempre estará actualizada y funcionando sin problemas.</p>
+<h4>Control de spam</h4>
+<p>Evitamos que el spam afecte tu sitio web. Nuestro servicio de mantenimiento web incluye herramientas y técnicas para mantener tu página libre de contenido no deseado.</p>
+<h4>Copias de seguridad</h4>
+<p>Realizamos backups regulares de tu sitio, correos y bases de datos. Nuestro mantenimiento web asegura que tu información esté protegida y siempre disponible.</p>
+<h4>Corrección de errores</h4>
+<p>Solucionamos cualquier problema técnico que pueda surgir en tu sitio. Con nuestro mantenimiento web, garantizamos una página libre de errores para una experiencia de usuario óptima.</p>
+<h4>Firewall de seguridad y antivirus</h4>
+<p>Protegemos tu sitio con las mejores soluciones antivirus. Nuestro mantenimiento web incluye la instalación y actualización de antivirus para asegurar que tu página esté siempre segura.</p>
+<h4>Hosting web</h4>
+<p>Te ofrecemos un hosting confiable y seguro. Nuestro mantenimiento web incluye la gestión de tu alojamiento para que siempre esté disponible y rápido.</p>
+<h4>Protección de datos RGPD y cookies</h4>
+<p>Cumplimos con las normativas de protección de datos y gestión de cookies. Nuestro mantenimiento web garantiza que tu sitio cumpla con todas las leyes de privacidad.</p>
+<h4>Monitoreo web</h4>
+<p>Vigilamos tu sitio constantemente para detectar y resolver problemas antes de que afecten a tus usuarios. Con nuestro mantenimiento web, tu página estará siempre en óptimas condiciones.</p>
+<h4>Gestión de dominios</h4>
+<p>Nos encargamos de la renovación y gestión de tus dominios. Nuestro mantenimiento web incluye todos los aspectos relacionados con la administración de tu nombre de dominio.</p>
+<h4>Asesoramiento y capacitación</h4>
+<p>Brindamos sesiones de asesoramiento y capacitaciones para que puedas gestionar tu sitio de manera más efectiva. Nuestro mantenimiento web incluye formación para ti y tu equipo.</p>
 <h2 id="beneficios-mantenimiento">Beneficios tangibles del mantenimiento web constante</h2>
 <p>La inversión en <strong>mantenimiento web</strong> se traduce en múltiples beneficios para tu negocio digital:</p>
 <ul>

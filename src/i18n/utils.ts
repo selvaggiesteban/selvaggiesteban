@@ -53,10 +53,10 @@ const serviceSlugMap: Record<string, string> = {
 };
 
 const cvSlugMap: Record<string, string> = {
-  'desarrollador-web-full-stack': 'full-stack-web-developer',
+  'programador-full-stack': 'full-stack-developer',
   'ingeniero-en-software': 'software-engineer',
   'ingeniero-en-informatica': 'computer-science-engineer',
-  'experto-en-posicionamiento-seo': 'seo-positioning-specialist',
+  'especialista-en-seo': 'seo-specialist',
 };
 
 const blogSlugMap: Record<string, string> = {

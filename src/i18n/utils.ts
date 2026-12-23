@@ -60,6 +60,7 @@ const cvSlugMap: Record<string, string> = {
 };
 
 const blogSlugMap: Record<string, string> = {
+  '11-proyectos-llms-produccion-doordash-american-express': '11-llm-projects-in-production-doordash-american-express',
   'actualizaciones-web': 'website-updates',
   'agente-de-ia-tu-guia-definitiva-para-la-inteligencia-autonoma': 'ai-agent-your-ultimate-guide-to-autonomous-intelligence',
   'agentes-de-ia-guia-completa-de-sistemas-inteligentes': 'ai-agents-complete-guide-to-intelligent-systems',
@@ -95,11 +96,15 @@ const blogSlugMap: Record<string, string> = {
   'investigacion-de-palabras-clave-guia-completa-seo': 'keyword-research-complete-seo-guide',
   'landing-page': 'landing-page',
   'las-mejores-herramientas-de-marketing-digital-para-2024': 'the-best-digital-marketing-tools-for-2024',
+  'lista-plugins-wordpress-esenciales': 'essential-wordpress-plugins-list',
   'mantenimiento-web-la-guia-definitiva-para-un-sitio-seguro-y-optimizado': 'web-maintenance-the-ultimate-guide-to-a-secure-and-optimized-website',
   'marketing-digital-en-lanus-guia-completa-para-tu-negocio': 'digital-marketing-in-lanus-complete-guide-for-your-business',
   'mercadolibre-woocommerce-sincronizar-envios-precios-stock': 'mercadolibre-and-woocommerce-how-to-sync-shipments-prices-and-stock-without-losing-sales',
   'monitorizacion-y-soporte-tecnico-web': 'web-monitoring-and-technical-support',
+  'optimizacion-cuota-d1-guia-agnostica': 'd1-quota-optimization-guide',
   'optimizacion-de-velocidad-web-guia-definitiva-para-el-exito': 'web-speed-optimization-the-ultimate-guide-to-success',
+  'optimizacion-web-guia-completa': 'web-optimization-complete-guide',
+  'plan-accion-seo-tienda-online-wordpress-woocommerce': 'seo-action-plan-woocommerce-online-store',
   'poisson-products-predecir-bugs-cumplir-deadlines': 'poisson-products-how-the-poisson-distribution-helps-me-meet-deadlines-at-200-quality',
   'posicionamiento-web-la-guia-definitiva-para-dominar-los-buscadores': 'web-positioning-the-ultimate-guide-to-mastering-search-engines',
   'prestashop-guia-completa-para-tu-tienda-online-exitosa': 'prestashop-complete-guide-to-your-successful-online-store',

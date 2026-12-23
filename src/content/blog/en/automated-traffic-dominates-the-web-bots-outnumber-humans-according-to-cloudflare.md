@@ -13,7 +13,7 @@ The way we interact with the Internet is undergoing a profound transformation in
 
 Currently, <strong>bots generate 57.3% of all web page requests</strong>, while humans account for only <strong>42.7%</strong>. This means that, officially, the majority of activity on the World Wide Web is no longer human.
 
-![Cloudflare chart showing bot vs human traffic](/assets/blog/bots/bot-traffic.png)
+![Cloudflare chart showing bot vs human traffic](/assets/blog/bots/bot-traffic.webp)
 
 ## Data Analysis
 

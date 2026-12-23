@@ -21,7 +21,7 @@ order: 3
     <p class="text-ink/70 text-sm">Reach your performance goals faster with a single, automated campaign. Google AI combines your assets across networks to maximize conversions and conversion value.</p>
   </div>
   <div class="bg-surface-soft p-6 rounded-[9px] border border-hairline text-center">
-    <img src="/assets/servicios/sem/maximo-rendimiento2.webp" alt="YouTube" class="w-full h-48 object-cover rounded-[9px] mb-4" />
+    <img src="/assets/servicios/sem/campanas-video.webp" alt="YouTube" class="w-full h-48 object-cover rounded-[9px] mb-4" />
     <h3 class="text-xl font-bold mb-2">YouTube Ads</h3>
     <p class="text-ink/70 text-sm">Connect with your audience through video. From discovery ads to bumper ads, I create strategies that capture attention and drive action on the world's second-largest search engine.</p>
   </div>

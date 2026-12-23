@@ -46,3 +46,13 @@ scripts/
 *.swp
 *.swo
 *~
+
+# Cloudflare local cache
+.cloudflare/
+
+# Proyectos y datos que no pertenecen al sitio (se gestionan por separado)
+/sniper-game/
+/nvidia-nim-mcp/
+/recorridos3d/
+/Real_Estate_Broker_clean/
+/.pipa/

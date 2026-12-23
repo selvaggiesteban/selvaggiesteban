@@ -5,6 +5,14 @@
   "routes": [
     { "pattern": "selvaggiesteban.dev", "custom_domain": true }
   ],
+  // Kept on purpose: the Cloudflare adapter injects a SESSION KV binding
+  // without an id when it is missing here, which can break the deploy.
+  "kv_namespaces": [
+    {
+      "binding": "SESSION",
+      "id": "1c5a4286556f4c4586baa4117d324c21"
+    }
+  ],
   "observability": {
     "enabled": true
   }

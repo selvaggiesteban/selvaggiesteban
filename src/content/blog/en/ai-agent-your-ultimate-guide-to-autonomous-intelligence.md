@@ -2,7 +2,7 @@
 title: "AI Agent: Your Ultimate Guide to Autonomous Intelligence"
 description: "Discover what an AI Agent is, how it works, and its transformative impact. This comprehensive guide explores its architecture, types, and practical applications."
 pubDate: 2026-01-20
-heroImage: "/assets/blog/covers/ai-agent-your-ultimate-guide-to-autonomous-intelligence.svg"
+heroImage: "/assets/blog/covers/agente-de-ia-tu-guia-definitiva-para-la-inteligencia-autonoma.svg"
 ---
 
 

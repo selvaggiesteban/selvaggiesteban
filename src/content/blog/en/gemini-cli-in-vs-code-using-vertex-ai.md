@@ -2,7 +2,7 @@
 title: "Gemini CLI in VS Code Using Vertex AI"
 description: "Working with artificial intelligence inside the editor can greatly accelerate project analysis, code review, and technical planning."
 pubDate: 2026-04-16
-heroImage: "/assets/blog/covers/gemini-cli-in-vs-code-using-vertex-ai.svg"
+heroImage: "/assets/blog/covers/gemini-cli.svg"
 ---
 
 

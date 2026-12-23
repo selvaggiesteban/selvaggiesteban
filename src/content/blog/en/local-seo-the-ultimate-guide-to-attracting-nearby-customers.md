@@ -2,7 +2,7 @@
 title: "Local SEO: The Ultimate Guide to Attracting Nearby Customers"
 description: "Master Local SEO for your business. Attract nearby customers with proven strategies and boost your online visibility on Google. Complete guide here!"
 pubDate: 2026-01-03
-heroImage: "/assets/blog/covers/local-seo-the-ultimate-guide-to-attracting-nearby-customers.svg"
+heroImage: "/assets/blog/covers/seo-local-la-guia-definitiva-para-atraer-clientes-cercanos.svg"
 ---
 
 

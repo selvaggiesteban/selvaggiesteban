@@ -2,7 +2,7 @@
 title: "Website Updates"
 description: "Discover why website updates are vital for security, performance, and SEO. Our complete guide teaches you how to keep your website optimized and competitive."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/website-updates.svg"
+heroImage: "/assets/blog/covers/actualizaciones-web.svg"
 ---
 
 

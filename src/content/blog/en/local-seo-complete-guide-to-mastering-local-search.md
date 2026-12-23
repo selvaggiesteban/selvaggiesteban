@@ -2,7 +2,7 @@
 title: "Local SEO: Complete Guide to Mastering Local Search"
 description: "Master Local SEO and get your business found by nearby customers. This complete guide teaches you key strategies to position your business locally."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/local-seo-complete-guide-to-mastering-local-search.svg"
+heroImage: "/assets/blog/covers/seo-local-guia-completa-para-dominar-la-busqueda-local.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "On-Page SEO: The Ultimate Guide to Mastering Your Website"
 description: "Master On-Page SEO with our complete guide. Learn how to optimize your content, titles, images, and URLs to improve your Google ranking. Boost your web visibility now!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/on-page-seo-the-ultimate-guide-to-mastering-your-website.svg"
+heroImage: "/assets/blog/covers/seo-on-page-la-guia-definitiva-para-dominar-tu-web.svg"
 ---
 
 

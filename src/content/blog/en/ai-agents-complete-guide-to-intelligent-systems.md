@@ -2,7 +2,7 @@
 title: "AI Agents: Complete Guide to Intelligent Systems"
 description: "Discover the fascinating world of AI Agents: what they are, how they work, their types, and applications. An essential guide to understanding intelligent autonomy."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/ai-agents-complete-guide-to-intelligent-systems.svg"
+heroImage: "/assets/blog/covers/agentes-de-ia-guia-completa-de-sistemas-inteligentes.svg"
 ---
 
 

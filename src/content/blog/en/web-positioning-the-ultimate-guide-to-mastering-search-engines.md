@@ -2,7 +2,7 @@
 title: "Web Positioning: The Ultimate Guide to Mastering Search Engines"
 description: "Discover what web positioning is, its fundamental pillars (SEO, SEM), and key strategies to dominate search engines. Boost your online visibility!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-positioning-the-ultimate-guide-to-mastering-search-engines.svg"
+heroImage: "/assets/blog/covers/posicionamiento-web-la-guia-definitiva-para-dominar-los-buscadores.svg"
 ---
 
 

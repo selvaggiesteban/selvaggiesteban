@@ -2,7 +2,7 @@
 title: "Web Security: Protecting Your Digital Fortress"
 description: "Protect your website from cyberattacks. Discover a comprehensive guide to web security and attack protection, common vulnerabilities, and effective defense strategies. Secure your online presence!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-security-protecting-your-digital-fortress.svg"
+heroImage: "/assets/blog/covers/seguridad-web-protegiendo-tu-fortaleza-digital.svg"
 ---
 
 

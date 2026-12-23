@@ -2,7 +2,7 @@
 title: "UX/UI Design: The Key to Exceptional Digital Products"
 description: "Discover the power of UX/UI Design to create exceptional digital products. Learn the keys to improving your project's user experience and interface."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/ux-ui-design-the-key-to-exceptional-digital-products.svg"
+heroImage: "/assets/blog/covers/diseno-ux-ui-la-clave-para-productos-digitales-excepcionales.svg"
 ---
 
 

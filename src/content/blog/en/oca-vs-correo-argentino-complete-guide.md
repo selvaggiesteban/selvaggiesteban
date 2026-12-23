@@ -2,7 +2,7 @@
 title: "OCA vs Correo Argentino: Complete Guide"
 description: "If you have a WooCommerce store and are looking for a reliable shipping solution within Argentina, the most popular options are **OCA**"
 pubDate: 2025-12-11
-heroImage: "/assets/blog/covers/oca-vs-correo-argentino-complete-guide.svg"
+heroImage: "/assets/blog/covers/guia-oca-vs-correo-argentino.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "Website Restoration: Complete Guide to Recovering Your Online Presence"
 description: "Learn to restore your website step by step with our complete guide. Discover how to recover your site, protect your data, and ensure the continuity of your online business effectively."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/website-restoration-complete-guide-to-recovering-your-online-presence.svg"
+heroImage: "/assets/blog/covers/restauracion-de-sitio-web-guia-completa-para-recuperar-tu-presencia.svg"
 ---
 
 

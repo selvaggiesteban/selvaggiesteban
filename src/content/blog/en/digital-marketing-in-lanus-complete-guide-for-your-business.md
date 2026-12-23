@@ -2,7 +2,7 @@
 title: "Digital Marketing in Lanús: Complete Guide for Your Business"
 description: "Discover how digital marketing in Lanús boosts your local business. Complete guide with SEO strategies, social media, and advertising to grow in the digital age."
 pubDate: 2026-01-01
-heroImage: "/assets/blog/covers/digital-marketing-in-lanus-complete-guide-for-your-business.svg"
+heroImage: "/assets/blog/covers/marketing-digital-en-lanus-guia-completa-para-tu-negocio.svg"
 ---
 
 

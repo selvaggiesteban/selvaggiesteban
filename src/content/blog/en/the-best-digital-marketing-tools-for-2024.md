@@ -2,7 +2,7 @@
 title: "The Best Digital Marketing Tools for 2024"
 description: "Discover the best marketing tools to power your digital strategy. Complete guide with SEO software, social media, email marketing, and analytics. Optimize your campaigns today!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/the-best-digital-marketing-tools-for-2024.svg"
+heroImage: "/assets/blog/covers/las-mejores-herramientas-de-marketing-digital-para-2024.svg"
 ---
 
 

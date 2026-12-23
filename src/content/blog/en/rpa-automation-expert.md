@@ -2,7 +2,7 @@
 title: "RPA Automation Expert"
 description: "If you've ever wondered how you can make certain boring, routine, and highly repetitive tasks disappear from your work routine, here's the"
 pubDate: 2026-05-14
-heroImage: "/assets/blog/covers/rpa-automation-expert.svg"
+heroImage: "/assets/blog/covers/experto-en-automatizacion-rpa.svg"
 ---
 
 

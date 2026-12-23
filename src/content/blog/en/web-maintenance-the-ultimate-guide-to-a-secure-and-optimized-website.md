@@ -2,7 +2,7 @@
 title: "Web Maintenance: The Ultimate Guide to a Secure and Optimized Website"
 description: "Discover the complete guide to essential web maintenance for your site's security, performance, and SEO. Secure your business's digital success!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-maintenance-the-ultimate-guide-to-a-secure-and-optimized-website.svg"
+heroImage: "/assets/blog/covers/mantenimiento-web-la-guia-definitiva-para-un-sitio-seguro-y-optimizado.svg"
 ---
 
 

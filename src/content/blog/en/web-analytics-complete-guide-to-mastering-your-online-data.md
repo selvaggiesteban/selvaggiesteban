@@ -2,7 +2,7 @@
 title: "Web Analytics: Complete Guide to Mastering Your Online Data"
 description: "Discover web analytics: optimize your site, understand your users, and improve your results with our complete guide."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-analytics-complete-guide-to-mastering-your-online-data.svg"
+heroImage: "/assets/blog/covers/analitica-web-guia-completa-para-dominar-tus-datos-online.svg"
 ---
 
 

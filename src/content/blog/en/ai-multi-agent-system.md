@@ -2,7 +2,7 @@
 title: "AI Multi-Agent System"
 description: "Discover how an AI Multi-Agent System revolutionizes complex problem solving. This comprehensive guide explores its architecture, benefits, and practical applications."
 pubDate: 2026-01-20
-heroImage: "/assets/blog/covers/ai-multi-agent-system.svg"
+heroImage: "/assets/blog/covers/sistema-multi-agente-con-ia.svg"
 ---
 
 

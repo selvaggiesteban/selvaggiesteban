@@ -2,7 +2,7 @@
 title: "Backups: Your Shield Against Data Loss"
 description: "Protect your critical data with a comprehensive backup guide. Learn types, strategies (3-2-1), and solutions for foolproof data backup."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/backups-your-shield-against-data-loss.svg"
+heroImage: "/assets/blog/covers/copias-de-seguridad-tu-escudo-contra-la-perdida-de-datos.svg"
 ---
 
 

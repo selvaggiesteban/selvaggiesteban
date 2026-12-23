@@ -2,7 +2,7 @@
 title: "Army of Juniors"
 description: "Discover how to build and manage a successful Army of Juniors. This guide explores advantages, challenges, and best practices for empowering your team and scaling your business with young talent."
 pubDate: 2026-01-20
-heroImage: "/assets/blog/covers/army-of-juniors.svg"
+heroImage: "/assets/blog/covers/ejercito-de-juniors.svg"
 ---
 
 

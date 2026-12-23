@@ -2,7 +2,7 @@
 title: "Web Monitoring and Technical Support"
 description: "Ensure your website's stability and performance. Discover the importance of web monitoring and technical support to prevent downtime and optimize your online presence."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-monitoring-and-technical-support.svg"
+heroImage: "/assets/blog/covers/monitorizacion-y-soporte-tecnico-web.svg"
 ---
 
 

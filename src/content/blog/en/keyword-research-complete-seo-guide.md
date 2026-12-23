@@ -2,7 +2,7 @@
 title: "Keyword Research: Complete SEO Guide"
 description: "Master keyword research with our exhaustive guide. Discover how to find the perfect keywords for your SEO, attract traffic, and outperform your competition. Start today!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/keyword-research-complete-seo-guide.svg"
+heroImage: "/assets/blog/covers/investigacion-de-palabras-clave-guia-completa-seo.svg"
 ---
 
 

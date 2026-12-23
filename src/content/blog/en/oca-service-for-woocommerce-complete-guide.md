@@ -2,7 +2,7 @@
 title: "OCA Service for WooCommerce: Complete Guide"
 description: "For WooCommerce (and for the Wanderlust OCA plugin), the service that OCA offers is:"
 pubDate: 2025-12-09
-heroImage: "/assets/blog/covers/oca-service-for-woocommerce-complete-guide.svg"
+heroImage: "/assets/blog/covers/guia-servicio-de-oca-woocommerce.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "Create Your Online Store: A Complete Guide to Digital Success"
 description: "Discover how to create your online store and scale your business. This complete guide offers key steps, platforms, and SEO strategies to sell more in the digital world."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/create-your-online-store-a-complete-guide-to-digital-success.svg"
+heroImage: "/assets/blog/covers/crea-tu-tienda-online-guia-completa-para-el-exito-digital.svg"
 ---
 
 

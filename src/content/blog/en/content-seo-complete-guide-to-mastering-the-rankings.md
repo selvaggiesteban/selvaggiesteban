@@ -2,7 +2,7 @@
 title: "Content SEO: Complete Guide to Mastering the Rankings"
 description: "Discover content SEO: the ultimate guide to creating content that ranks. Learn strategies, tools, and how to optimize your digital strategy today."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/content-seo-complete-guide-to-mastering-the-rankings.svg"
+heroImage: "/assets/blog/covers/seo-de-contenidos-guia-completa-para-dominar-el-ranking.svg"
 ---
 
 

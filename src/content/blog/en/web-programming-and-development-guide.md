@@ -2,7 +2,7 @@
 title: "Web Programming and Development Guide"
 description: "Resources and tools for programmers and web developers."
 pubDate: 2025-11-26
-heroImage: "/assets/blog/covers/web-programming-and-development-guide.svg"
+heroImage: "/assets/blog/covers/guia-programacion-y-desarrollo-web.svg"
 ---
 
 

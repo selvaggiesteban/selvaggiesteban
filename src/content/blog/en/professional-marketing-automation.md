@@ -2,7 +2,7 @@
 title: "Professional Marketing Automation"
 description: "It all started on a Tuesday night, around three in the morning. The Buenos Aires cold was seeping through the cracks of my window, but I barely"
 pubDate: 2026-05-04
-heroImage: "/assets/blog/covers/professional-marketing-automation.svg"
+heroImage: "/assets/blog/covers/automatizacion-de-marketing-profesional.svg"
 ---
 
 

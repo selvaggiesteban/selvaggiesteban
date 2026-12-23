@@ -2,7 +2,7 @@
 title: "WooCommerce Guide"
 description: "Objective: in this tutorial you will learn to review the basic WooCommerce configuration and manage the product catalog (create, edit,"
 pubDate: 2025-12-05
-heroImage: "/assets/blog/covers/woocommerce-guide.svg"
+heroImage: "/assets/blog/covers/guia-woocommerce.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "Web Speed Optimization: The Ultimate Guide to Success"
 description: "Learn to master web speed optimization to improve your site's performance, user experience, and SEO. Discover key techniques and essential tools."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-speed-optimization-the-ultimate-guide-to-success.svg"
+heroImage: "/assets/blog/covers/optimizacion-de-velocidad-web-guia-definitiva-para-el-exito.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "WooCommerce: The Ultimate Guide for Your Online Store"
 description: "Discover WooCommerce, the leading WordPress plugin for creating online stores. This complete guide covers installation, configuration, features, and optimization for your ecommerce."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/woocommerce-the-ultimate-guide-for-your-online-store.svg"
+heroImage: "/assets/blog/covers/woocommerce-la-guia-definitiva-para-tu-tienda-online.svg"
 ---
 
 

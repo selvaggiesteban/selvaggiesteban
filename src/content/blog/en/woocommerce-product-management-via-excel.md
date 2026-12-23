@@ -2,7 +2,7 @@
 title: "WooCommerce Product Management via Excel"
 description: "Goal: this guide explains how to export WooCommerce products to a CSV file, bulk edit them in Excel or Google Sheets, and import them back to update the catalog."
 pubDate: 2025-12-05
-heroImage: "/assets/blog/covers/woocommerce-product-management-via-excel.svg"
+heroImage: "/assets/blog/covers/guia-woocommerce-desde-excel.svg"
 ---
 
 

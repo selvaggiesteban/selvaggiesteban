@@ -2,7 +2,7 @@
 title: "Off-Page SEO: The Ultimate Guide to Mastering External Positioning"
 description: "Discover what Off-Page SEO is and how its external strategies boost your ranking. A complete guide to building authority and improving your web positioning."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/off-page-seo-the-ultimate-guide-to-mastering-external-positioning.svg"
+heroImage: "/assets/blog/covers/seo-off-page-la-guia-definitiva-para-dominar-el-posicionamiento.svg"
 ---
 
 

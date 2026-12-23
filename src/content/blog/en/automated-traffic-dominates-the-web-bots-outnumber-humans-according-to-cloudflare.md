@@ -2,7 +2,7 @@
 title: "Automated Traffic Dominates the Web: Bots Outnumber Humans According to Cloudflare"
 description: "Live data from Cloudflare reveals that bots now generate 57.3% of web page traffic, marking a milestone in Internet history where machines surpass human activity."
 pubDate: "2026-06-08"
-heroImage: "/assets/blog/covers/automated-traffic-dominates-the-web-bots-outnumber-humans-according-to-cloudflare.svg"
+heroImage: "/assets/blog/covers/trafico-bots-supera-humanos-cloudflare.svg"
 tags: ["Artificial Intelligence", "Cybersecurity", "Cloudflare", "Web Traffic", "Automation"]
 category: "Tech News"
 ---

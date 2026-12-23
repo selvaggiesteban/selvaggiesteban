@@ -2,7 +2,7 @@
 title: "WordPress Guide"
 description: "Objective: this guide shows you step by step how to access the WordPress panel, identify the main parts of the dashboard, and configure the basic general settings of your site."
 pubDate: 2025-12-05
-heroImage: "/assets/blog/covers/wordpress-guide.svg"
+heroImage: "/assets/blog/covers/guia-wordpress.svg"
 ---
 
 

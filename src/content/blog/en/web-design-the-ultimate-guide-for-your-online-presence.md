@@ -2,7 +2,7 @@
 title: "Web Design: The Ultimate Guide for Your Online Presence"
 description: "Discover the power of professional web design. Learn about UX, SEO, responsive design, and key tools to create a successful website. Your complete guide!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/web-design-the-ultimate-guide-for-your-online-presence.svg"
+heroImage: "/assets/blog/covers/diseno-web-la-guia-definitiva-para-tu-presencia-online.svg"
 ---
 
 

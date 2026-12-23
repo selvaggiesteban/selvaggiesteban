@@ -2,7 +2,7 @@
 title: "Poisson Products: How the Poisson Distribution Helps Me Meet Deadlines at 200% Quality"
 description: "Discover how Poisson Products was born — a CLI tool that uses the Poisson distribution to predict bugs, simulate workload, and help you plan projects with 200% quality."
 pubDate: "2026-06-13"
-heroImage: "/assets/blog/covers/poisson-products-how-the-poisson-distribution-helps-me-meet-deadlines-at-200-quality.svg"
+heroImage: "/assets/blog/covers/poisson-products-predecir-bugs-cumplir-deadlines.svg"
 tags: ["Python", "Poisson", "Quality", "Deadlines", "Productivity", "Testing", "Open Source"]
 category: "Tools"
 ---

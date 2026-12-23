@@ -2,7 +2,7 @@
 title: "Free Claude Code"
 description: "You need to download Ollama and register, then, when you're on your Windows computer running a web programming and development session in VS Code,"
 pubDate: 2026-02-17
-heroImage: "/assets/blog/covers/free-claude-code.svg"
+heroImage: "/assets/blog/covers/claude-code-gratis.svg"
 ---
 
 

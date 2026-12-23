@@ -2,7 +2,7 @@
 title: "Creating an SSH Key for a VPS on Hostinger"
 description: "When I work with a VPS on Hostinger, one of the first things I do is set up secure SSH access. I don't like relying on passwords"
 pubDate: 2026-04-18
-heroImage: "/assets/blog/covers/creating-an-ssh-key-for-a-vps-on-hostinger.svg"
+heroImage: "/assets/blog/covers/crear-clave-ssh-vps-en-hostinger.svg"
 ---
 
 

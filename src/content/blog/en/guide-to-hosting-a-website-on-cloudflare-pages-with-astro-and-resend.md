@@ -2,7 +2,7 @@
 title: "Guide to Hosting a Website on Cloudflare Pages with Astro and Resend"
 description: "Learn the definitive method for deploying ultra-fast websites with functional forms and 100% free hosting using Astro, Cloudflare, and Resend."
 pubDate: 2026-06-07
-heroImage: "/assets/blog/covers/guide-to-hosting-a-website-on-cloudflare-pages-with-astro-and-resend.svg"
+heroImage: "/assets/blog/covers/alojar-web-en-cloudflare-pages-con-astro-y-resend.svg"
 seoTitle: "Free Hosting on Cloudflare Pages with Astro and Resend | Guide"
 seoDescription: "Learn how to host your website for free on Cloudflare Pages using Astro v6 and Resend. Fix error 10014 and configure Turnstile with this playbook."
 permalink: "/blog/alojar-web-en-cloudflare-pages-con-astro-y-resend"

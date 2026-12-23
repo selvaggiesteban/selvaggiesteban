@@ -2,7 +2,7 @@
 title: "WordPress Expert: Your Ultimate Guide to Digital Success"
 description: "Discover why a WordPress Expert is crucial for your online business. A complete guide to services, benefits, and how to choose the best specialist."
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/wordpress-expert-your-ultimate-guide-to-digital-success.svg"
+heroImage: "/assets/blog/covers/experto-wordpress-tu-guia-definitiva-para-el-exito-digital.svg"
 ---
 
 

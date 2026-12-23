@@ -2,7 +2,7 @@
 title: "AI Prompts"
 description: "Writing an article optimized for Google SEO in first person singular, in English of '{%}' of category of '{%}' for the institutional blog of"
 pubDate: 2026-04-22
-heroImage: "/assets/blog/covers/ai-prompts.svg"
+heroImage: "/assets/blog/covers/prompts-para-ia.svg"
 ---
 
 

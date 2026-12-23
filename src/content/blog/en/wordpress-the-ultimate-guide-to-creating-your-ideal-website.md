@@ -2,7 +2,7 @@
 title: "WordPress: The Ultimate Guide to Creating Your Ideal Website"
 description: "Discover WordPress, the leading CMS for creating professional websites. A complete guide on how to use it, its advantages, themes, plugins, and SEO optimization. Get started today!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/wordpress-the-ultimate-guide-to-creating-your-ideal-website.svg"
+heroImage: "/assets/blog/covers/wordpress-la-guia-definitiva-para-crear-tu-web-ideal.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "Wholesale Pricing Guide"
 description: "The idea would look like this:"
 pubDate: 2025-12-11
-heroImage: "/assets/blog/covers/wholesale-pricing-guide.svg"
+heroImage: "/assets/blog/covers/guia-precios-mayoristas.svg"
 ---
 
 

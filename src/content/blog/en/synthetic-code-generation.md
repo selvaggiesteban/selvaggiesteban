@@ -2,7 +2,7 @@
 title: "Synthetic Code Generation"
 description: "Discover Synthetic Code Generation: optimize development, testing, and security. A comprehensive guide covering its benefits, applications, and the future of programming."
 pubDate: 2026-01-20
-heroImage: "/assets/blog/covers/synthetic-code-generation.svg"
+heroImage: "/assets/blog/covers/generacion-de-codigo-sintetico.svg"
 ---
 
 

@@ -2,7 +2,7 @@
 title: "PrestaShop: Complete Guide to Your Successful Online Store"
 description: "Discover PrestaShop, the leading open source platform for creating your online store. Complete guide with features, advantages, disadvantages, and how to get started. Sell more!"
 pubDate: 2026-01-06
-heroImage: "/assets/blog/covers/prestashop-complete-guide-to-your-successful-online-store.svg"
+heroImage: "/assets/blog/covers/prestashop-guia-completa-para-tu-tienda-online-exitosa.svg"
 ---
 
 

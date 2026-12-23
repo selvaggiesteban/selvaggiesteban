@@ -2,7 +2,7 @@
 title: "The Future of JavaScript: Which Framework Will Dominate in 2026?"
 description: "Discover what the JavaScript framework landscape has in store for 2026. We analyze trends, predictions, and the challenges of front-end development. Get ready for the future!"
 pubDate: 2026-02-23
-heroImage: "/assets/blog/covers/the-future-of-javascript-which-framework-will-dominate-in-2026.svg"
+heroImage: "/assets/blog/covers/el-futuro-de-javascript-que-framework-dominara-en-2026.svg"
 ---
 
 

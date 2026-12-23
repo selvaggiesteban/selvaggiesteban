@@ -1,7 +1,10 @@
 {
   "compatibility_date": "2026-06-04",
   "compatibility_flags": ["global_fetch_strictly_public", "nodejs_compat"],
-  "name": "receptive-resonance",
+  // The domain selvaggiesteban.dev is served by this Worker name.
+  // Keep it in sync with the deployed script, otherwise deploys go to a
+  // Worker that is not serving the site.
+  "name": "selvaggiesteban",
   "routes": [
     { "pattern": "selvaggiesteban.dev", "custom_domain": true }
   ],

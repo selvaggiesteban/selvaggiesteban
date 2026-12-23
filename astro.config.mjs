@@ -37,10 +37,6 @@ export default defineConfig({
     '/en/cv/seo-positioning-specialist': '/en/cv/seo-specialist',
     '/politica-de-privacidad': '/es/privacy-policy',
     '/politica-de-cookies': '/es/cookie-policy',
-    // Legacy CRM URLs (presupuestos / login): keep old links working
-    '/presupuestos': '/es/contact',
-    '/presupuestos/[...path]': '/es/contact',
-    '/login': '/es/contact',
   },
   vite: {
     plugins: [tailwindcss()]

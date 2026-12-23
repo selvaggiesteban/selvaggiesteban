@@ -4,7 +4,7 @@ import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import CookieBanner from '../components/CookieBanner.astro';
-import { getLocaleFromUrl } from '../i18n/utils';
+import { getLocaleFromUrl, getLocalizedUrl, getOppositeLocale } from '../i18n/utils';
 import '../styles/global.css';
 
 interface Props {
@@ -25,18 +25,14 @@ const locale = propLocale || getLocaleFromUrl(Astro.url);
 const currentUrl = Astro.url.href;
 const siteUrl = 'https://selvaggiesteban.dev';
 
-// Alternate language URLs for hreflang
+// Alternate language URLs for hreflang.
+// Resolved through the slug maps so the link never points to a 404
+// (blog, services and CV posts use a different slug per locale).
 const currentPath = Astro.url.pathname;
-let alternatePath = currentPath;
-if (currentPath.startsWith('/es/')) {
-  alternatePath = '/en' + currentPath.slice(3);
-} else if (currentPath.startsWith('/en/')) {
-  alternatePath = '/es' + currentPath.slice(3);
-} else {
-  alternatePath = '/en' + currentPath;
-}
-
+const alternatePath = getLocalizedUrl(Astro.url, getOppositeLocale(locale));
 const alternateUrl = `${siteUrl}${alternatePath}`;
+// x-default must point to a single canonical URL, not to the page being viewed.
+const defaultLocaleUrl = `${siteUrl}${locale === 'es' ? currentPath : getLocalizedUrl(Astro.url, 'es')}`;
 
 // 1. Main Entity Schema (ProfessionalService + Person Hybrid)
 const baseEntitySchema: Record<string, any> = {
@@ -121,12 +117,12 @@ const schemas = [baseEntitySchema, blogSchema, serviceSchema, profileSchema].fil
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
-    <SEO {title} {description} {image} {canonical} />
+    <SEO {title} {description} {image} {canonical} ogType={articleSchema ? 'article' : 'website'} publishedTime={pubDate} />
     <meta property="og:locale" content={locale === 'es' ? 'es_AR' : 'en_US'} />
     <meta property="og:locale:alternate" content={locale === 'es' ? 'en_US' : 'es_AR'} />
     <link rel="alternate" hreflang={locale} href={currentUrl} />
     <link rel="alternate" hreflang={locale === 'es' ? 'en' : 'es'} href={alternateUrl} />
-    <link rel="alternate" hreflang="x-default" href={`${siteUrl}${currentPath.startsWith('/en') ? currentPath : currentPath}`} />
+    <link rel="alternate" hreflang="x-default" href={defaultLocaleUrl} />
     {schemas.map(schema => (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}

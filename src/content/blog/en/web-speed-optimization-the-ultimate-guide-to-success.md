@@ -1,6 +1,6 @@
 ---
-title: "Web Speed Optimization: The Ultimate Guide to Success"
-description: "Learn to master web speed optimization to improve your site's performance, user experience, and SEO. Discover key techniques and essential tools."
+title: "Web Speed Optimization: Core Web Vitals and Rankings"
+description: "Practical web performance guide: Core Web Vitals, LCP, image optimization, caching and measurement. Speed up your site and improve your SEO."
 pubDate: 2026-01-06
 heroImage: "/assets/blog/covers/optimizacion-de-velocidad-web-guia-definitiva-para-el-exito.svg"
 ---

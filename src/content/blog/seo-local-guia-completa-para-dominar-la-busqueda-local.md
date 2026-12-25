@@ -1,6 +1,6 @@
 ---
-title: "SEO Local: Guía Completa para Dominar la Búsqueda Local"
-description: "Domina el SEO Local y haz que tu negocio sea encontrado por clientes cercanos. Esta guía completa te enseña estrategias clave para posicionar tu empresa localmente."
+title: "SEO Local: Guía Completa para Posicionarte en el Mapa Local"
+description: "Guía paso a paso de SEO local: Google Business Profile, palabras clave locales, directorios, reseñas y enlaces. Consigue que te encuentren cerca."
 pubDate: 2026-01-06
 heroImage: "/assets/blog/covers/seo-local-guia-completa-para-dominar-la-busqueda-local.svg"
 ---

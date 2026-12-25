@@ -1,6 +1,6 @@
 ---
-title: "SEO Local: La Guía Definitiva para Atraer Clientes Cercanos"
-description: "Domina el SEO Local para tu negocio. Atrae clientes cercanos con estrategias probadas y aumenta tu visibilidad online en Google. ¡Guía completa aquí!"
+title: "SEO Local: Estrategia para Atraer Clientes Cercanos"
+description: "Estrategia práctica de SEO local para convertir búsquedas cercanas en clientes: palabras clave, Google Business Profile, reseñas y medición."
 pubDate: 2026-01-03
 heroImage: "/assets/blog/covers/seo-local-la-guia-definitiva-para-atraer-clientes-cercanos.svg"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Local SEO: Complete Guide to Mastering Local Search"
-description: "Master Local SEO and get your business found by nearby customers. This complete guide teaches you key strategies to position your business locally."
+title: "Local SEO Guide: How to Rank in the Local Pack"
+description: "Step-by-step local SEO: Google Business Profile, local keywords, directories, reviews and links. Get your business found by nearby customers."
 pubDate: 2026-01-06
 heroImage: "/assets/blog/covers/seo-local-guia-completa-para-dominar-la-busqueda-local.svg"
 ---

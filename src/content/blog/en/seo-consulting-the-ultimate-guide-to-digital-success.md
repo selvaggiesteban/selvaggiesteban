@@ -1,6 +1,6 @@
 ---
-title: "SEO Consulting: The Ultimate Guide to Digital Success"
-description: "Discover how expert SEO Consulting can transform your online presence. Boost your visibility, organic traffic, and sales with proven strategies. Your digital success starts here!"
+title: "SEO Consulting: What It Includes and How to Measure It"
+description: "What SEO consulting involves, how success is measured, and how to improve your organic visibility: audits, strategy and keyword research."
 pubDate: 2026-01-06
 heroImage: "/assets/blog/covers/consultoria-seo-guia-definitiva-para-el-exito-digital.svg"
 ---

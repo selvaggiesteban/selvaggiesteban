@@ -41,7 +41,7 @@ const baseEntitySchema: Record<string, any> = {
   "@id": `${siteUrl}/#identity`,
   "name": "Esteban Selvaggi",
   "url": siteUrl,
-  "image": "https://media.licdn.com/dms/image/v2/C4E03AQEYYjT26_Y7Wg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1628026194726?e=1746662400&v=beta&t=90Q5k3s31p6Aqz6m1k46uJ321q535q3065w019p9e9A",
+  "image": `${siteUrl}/assets/avatar.jpg`,
   "jobTitle": locale === 'en' ? 'Computer Engineer' : 'Ingeniero Informático',
   "description": locale === 'en'
     ? 'Computer Engineer specialized in software engineering and SEO positioning.'
@@ -100,14 +100,38 @@ const serviceSchema = isService ? {
   }
 } : null;
 
-// 4. Conditional Profile Schema
+// 4. Organization Schema (brand/entity recognition)
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${siteUrl}/#organization`,
+  "name": "selvaggiesteban.dev",
+  "alternateName": "Esteban Selvaggi",
+  "url": siteUrl,
+  "logo": {
+    "@type": "ImageObject",
+    "url": `${siteUrl}/og-image.png`,
+    "width": 1200,
+    "height": 630
+  },
+  "email": "selvaggiesteban@gmail.com",
+  "sameAs": [
+    "https://x.com/selvaggiesteban",
+    "https://linkedin.com/in/selvaggiesteban",
+    "https://github.com/selvaggiesteban"
+  ],
+  "address": baseEntitySchema.address,
+  "founder": { "@id": `${siteUrl}/#identity` }
+};
+
+// 5. Conditional Profile Schema
 const profileSchema = isProfile ? {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "mainEntity": { "@id": `${siteUrl}/#identity` }
 } : null;
 
-const schemas = [baseEntitySchema, blogSchema, serviceSchema, profileSchema].filter(Boolean);
+const schemas = [baseEntitySchema, organizationSchema, blogSchema, serviceSchema, profileSchema].filter(Boolean);
 ---
 
 <!doctype html>

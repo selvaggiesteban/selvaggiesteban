@@ -1,6 +1,6 @@
 ---
-title: "Consultoría SEO: Guía Definitiva para el Éxito Digital"
-description: "Descubre cómo una Consultoría SEO experta puede transformar tu presencia online. Aumenta tu visibilidad, tráfico orgánico y ventas con estrategias probadas. ¡Tu éxito digital comienza aquí!"
+title: "Consultoría SEO: Qué Incluye y Cómo Mejorar tu Posicionamiento"
+description: "Qué incluye una consultoría SEO, cómo se mide el éxito y cómo mejorar el posicionamiento orgánico de tu web: auditoría, estrategia y palabras clave."
 pubDate: 2026-01-06
 heroImage: "/assets/blog/covers/consultoria-seo-guia-definitiva-para-el-exito-digital.svg"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Optimización de Velocidad Web: Guía Definitiva para el Éxito"
-description: "Aprende a dominar la optimización de velocidad web para mejorar el rendimiento de tu sitio, la experiencia de usuario y tu SEO. Descubre técnicas clave y herramientas esenciales."
+title: "Optimización de Velocidad Web: Core Web Vitals y SEO"
+description: "Guía práctica de rendimiento web: Core Web Vitals, LCP, optimización de imágenes, caché y medición. Acelera tu sitio y mejora tu SEO."
 pubDate: 2026-01-06
 heroImage: "/assets/blog/covers/optimizacion-de-velocidad-web-guia-definitiva-para-el-exito.svg"
 ---

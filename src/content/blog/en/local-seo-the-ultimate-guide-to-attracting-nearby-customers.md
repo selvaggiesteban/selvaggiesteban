@@ -1,6 +1,6 @@
 ---
-title: "Local SEO: The Ultimate Guide to Attracting Nearby Customers"
-description: "Master Local SEO for your business. Attract nearby customers with proven strategies and boost your online visibility on Google. Complete guide here!"
+title: "Local SEO Strategy: Turn Nearby Searches into Customers"
+description: "A practical local SEO strategy: keyword research, Google Business Profile, reviews and tracking to attract customers in your area."
 pubDate: 2026-01-03
 heroImage: "/assets/blog/covers/seo-local-la-guia-definitiva-para-atraer-clientes-cercanos.svg"
 ---

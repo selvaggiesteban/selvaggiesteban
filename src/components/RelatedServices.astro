@@ -1,0 +1,84 @@
+---
+import { getLocaleFromUrl } from '../i18n/utils';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = '' } = Astro.props;
+const locale = getLocaleFromUrl(Astro.url);
+
+const copy = {
+  es: {
+    heading: '¿Necesitás ayuda con tu proyecto?',
+    sub: 'Servicios relacionados con lo que leíste:',
+  },
+  en: {
+    heading: 'Need help with your project?',
+    sub: 'Services related to what you just read:',
+  },
+}[locale];
+
+/**
+ * Services linked by relevance. Matching uses specific phrases from the
+ * post title/description so that generic tech posts do not get irrelevant
+ * commercial links.
+ */
+const services = [
+  {
+    es: { href: '/es/services/posicionamiento-seo', label: 'Posicionamiento SEO', desc: 'Aparecé en Google cuando tus clientes te buscan.' },
+    en: { href: '/en/services/seo-positioning', label: 'SEO Positioning', desc: 'Rank on Google when your customers search for you.' },
+    match: ['seo', 'posicionamiento', 'búsqueda', 'busqueda', 'palabras clave', 'keywords', 'ranking', 'search engine', 'local pack', 'google business profile', 'consultoría seo', 'seo consulting'],
+  },
+  {
+    es: { href: '/es/services/diseno-web-responsive', label: 'Diseño web responsive', desc: 'Sitios rápidos, modernos y optimizados para convertir.' },
+    en: { href: '/en/services/responsive-web-design', label: 'Responsive Web Design', desc: 'Fast, modern websites optimized to convert.' },
+    match: ['diseño web', 'web design', 'sitio web', 'website', 'landing page', 'wordpress', 'woocommerce', 'core web vitals', 'velocidad web', 'web speed', 'optimización web', 'restauración de sitio', 'website restoration', 'ux/ui', 'ux design'],
+  },
+  {
+    es: { href: '/es/services/posicionamiento-sem', label: 'Posicionamiento SEM', desc: 'Campañas de Google Ads orientadas a resultados.' },
+    en: { href: '/en/services/sem-positioning', label: 'SEM Positioning', desc: 'Google Ads campaigns focused on results.' },
+    match: ['google ads', 'sem', 'campañas de', 'campaigns', 'adwords', 'pauta publicitaria', 'paid media', 'anuncios'],
+  },
+  {
+    es: { href: '/es/services/e-mail-marketing', label: 'E-mail marketing', desc: 'Automatizaciones que nutren leads y generan ventas.' },
+    en: { href: '/en/services/e-mail-marketing', label: 'Email Marketing', desc: 'Automations that nurture leads and drive sales.' },
+    match: ['email marketing', 'e-mail marketing', 'newsletter', 'marketing automation', 'automatización de marketing', 'correo electrónico'],
+  },
+  {
+    es: { href: '/es/services/software-a-medida', label: 'Software a medida', desc: 'Aplicaciones, APIs e integraciones para tu negocio.' },
+    en: { href: '/en/services/custom-software', label: 'Custom Software', desc: 'Applications, APIs and integrations for your business.' },
+    match: ['software a medida', 'custom software', 'desarrollo de software', 'api rest', 'backend', 'integraciones', 'aplicación web'],
+  },
+];
+
+const text = `${title} ${description}`.toLowerCase();
+const shown = services
+  .filter((s) => s.match.some((keyword) => text.includes(keyword)))
+  .slice(0, 2);
+---
+
+{shown.length > 0 && (
+  <section class="mt-16 pt-8 border-t border-hairline">
+    <h2 class="text-xl font-bold text-ink mb-1">{copy.heading}</h2>
+    <p class="text-sm text-ink/60 mb-6">{copy.sub}</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {shown.map((service) => {
+        const item = locale === 'es' ? service.es : service.en;
+        return (
+          <a
+            href={item.href}
+            class="group block bg-surface-soft border border-hairline rounded-2xl p-5 hover:border-primary transition-colors"
+          >
+            <span class="font-bold text-ink group-hover:text-primary transition-colors flex items-center gap-2">
+              {item.label}
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-hover:translate-x-1"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+            <span class="block text-sm text-ink/70 mt-1">{item.desc}</span>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+)}

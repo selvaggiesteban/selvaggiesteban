@@ -65,6 +65,7 @@ const blogSlugMap: Record<string, string> = {
   'agente-de-ia-tu-guia-definitiva-para-la-inteligencia-autonoma': 'ai-agent-your-ultimate-guide-to-autonomous-intelligence',
   'agentes-de-ia-guia-completa-de-sistemas-inteligentes': 'ai-agents-complete-guide-to-intelligent-systems',
   'alojar-web-en-cloudflare-pages-con-astro-y-resend': 'guide-to-hosting-a-website-on-cloudflare-pages-with-astro-and-resend',
+  'auditoria-seo-guia-completa': 'seo-audit-complete-guide',
   'analitica-web-guia-completa-para-dominar-tus-datos-online': 'web-analytics-complete-guide-to-mastering-your-online-data',
   'automatizacion-de-marketing-profesional': 'professional-marketing-automation',
   'claude-code-gratis': 'free-claude-code',

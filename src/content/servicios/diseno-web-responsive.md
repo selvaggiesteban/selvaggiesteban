@@ -23,4 +23,4 @@ Un sitio visualmente atractivo no sirve de nada si el código detrás es pesado 
 
 Ya sea que necesites un eCommerce con pasarelas de pago (Stripe, Mercado Pago) y catálogos dinámicos, o una Landing Page específica para una campaña publicitaria, estructuro cada píxel con un propósito. Guiamos al usuario de forma natural hacia la acción de compra o contacto, reduciendo la fricción y abandonos.
 
-Si estás listo para elevar la percepción de tu marca y tener una página que verdaderamente trabaje para ti las 24 horas, no dudes en [contactarme ahora mismo](/contacto) y empezaremos a bosquejar tu próxima plataforma exitosa.
+Si estás listo para elevar la percepción de tu marca y tener una página que verdaderamente trabaje para ti las 24 horas, no dudes en [contactarme ahora mismo](/es/contact) y empezaremos a bosquejar tu próxima plataforma exitosa.

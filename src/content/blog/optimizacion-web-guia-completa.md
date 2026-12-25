@@ -147,4 +147,4 @@ Realizamos un monitoreo constante y mantenemos la optimización web para asegura
 
 ---
 
-*¿Quieres mejorar el rendimiento de tu sitio web? [Contáctanos](/contacto) para una auditoría de optimización web personalizada.*
+*¿Quieres mejorar el rendimiento de tu sitio web? [Contáctanos](/es/contact) para una auditoría de optimización web personalizada.*

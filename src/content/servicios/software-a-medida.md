@@ -23,4 +23,4 @@ Trabajo con metodologías ágiles que te permiten ver avances reales cada pocas 
 
 La seguridad de los datos es la base de cualquier software corporativo. Implemento protocolos de encriptación y sistemas de autenticación avanzados que garantizan la confidencialidad de tu información. Además, si tu volumen de datos se multiplica, el sistema no colapsará. Está diseñado para crecer modularmente, ahorrándote migraciones dolorosas en el futuro.
 
-Si buscas una herramienta que verdaderamente potencie la productividad de tu equipo y centralice tus operaciones en una única plataforma infalible, te invito a [reservar una consultoría técnica conmigo](/contacto) donde trazaremos la ruta hacia tu próxima solución digital.
+Si buscas una herramienta que verdaderamente potencie la productividad de tu equipo y centralice tus operaciones en una única plataforma infalible, te invito a [reservar una consultoría técnica conmigo](/es/contact) donde trazaremos la ruta hacia tu próxima solución digital.

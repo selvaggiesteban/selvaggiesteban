@@ -137,7 +137,7 @@ Sistema de automatizaci├│n de campa├▒as de email marketing con templates
 
 Estos **11 proyectos con LLMs** demuestran experiencia pr├íctica en las tecnolog├¡as m├ís demandadas del mercado laboral de IA. Cada proyecto incluye m├®tricas reales de producci├│n y los bullets exactos que los sistemas ATS buscan en tu CV.
 
-┬┐Quer├®s implementar alguno de estos proyectos en tu empresa? [Contactanos](https://selvaggiesteban.dev/contacto) para una consultor├¡a personalizada.
+┬┐Quer├®s implementar alguno de estos proyectos en tu empresa? [Contactanos](/es/contact) para una consultor├¡a personalizada.
 
 ---
 

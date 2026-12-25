@@ -111,4 +111,4 @@ Muestra las reseñas de Google My Business directamente en tu sitio web.
 
 ---
 
-*¿Necesitas ayuda para configurar estos plugins en tu sitio WordPress? [Contáctanos](/contacto) para asesoramiento especializado.*
+*¿Necesitas ayuda para configurar estos plugins en tu sitio WordPress? [Contáctanos](/es/contact) para asesoramiento especializado.*

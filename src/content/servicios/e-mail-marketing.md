@@ -23,4 +23,4 @@ La verdadera magia ocurre cuando configuras flujos automáticos. Implementar el 
 
 Mandar el mismo correo a toda tu base de datos es un grave error. La clave de mi servicio de e-mail marketing es la hiper-segmentación. Divido a tu audiencia según su comportamiento de compra, intereses y ubicación. Al igual que [las mejores prácticas dictadas por Mailchimp](https://mailchimp.com/es/resources/email-marketing/), personalizo cada campaña para que el receptor sienta que le estás hablando exclusivamente a él.
 
-Si quieres aprovechar la mina de oro que es tu base de contactos actual o empezar a captar leads de calidad, [escríbeme hoy a través de la página de contacto](/contacto) y comenzaremos a diseñar tu primer embudo automatizado.
+Si quieres aprovechar la mina de oro que es tu base de contactos actual o empezar a captar leads de calidad, [escríbeme hoy a través de la página de contacto](/es/contact) y comenzaremos a diseñar tu primer embudo automatizado.

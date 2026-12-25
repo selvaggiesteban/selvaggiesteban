@@ -80,4 +80,4 @@ Usar herramientas como Ahrefs, SEMrush o Moz para hacer un seguimiento del posic
 
 ---
 
-*¿Necesitas ayuda para implementar este plan de acción SEO en tu tienda WooCommerce? [Contáctanos](/contacto) para una auditoría personalizada.*
+*¿Necesitas ayuda para implementar este plan de acción SEO en tu tienda WooCommerce? [Contáctanos](/es/contact) para una auditoría personalizada.*

@@ -23,4 +23,4 @@ Un buen trabajo de optimización comienza desde los cimientos. A diferencia de l
 
 La optimización On-Page asegura que tu código y tus textos estén pulidos, utilizando las palabras clave de forma natural (evitando el *keyword stuffing*). Sin embargo, el trabajo no termina ahí. La autoridad se construye con un posicionamiento SEO Off-Page sólido, obteniendo menciones de calidad desde sitios relevantes que actúan como votos de confianza hacia tu negocio.
 
-No dejes que tu competencia se lleve a todos los clientes que buscan en Google lo que tú ofreces. [Escríbeme hoy a través de la sección de contacto](/contacto) y comencemos a escalar posiciones hasta llegar a la cima de los resultados orgánicos.
+No dejes que tu competencia se lleve a todos los clientes que buscan en Google lo que tú ofreces. [Escríbeme hoy a través de la sección de contacto](/es/contact) y comencemos a escalar posiciones hasta llegar a la cima de los resultados orgánicos.
